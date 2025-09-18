@@ -1,0 +1,14 @@
+D:\Web API Projects\Polymorphism\Polymorphism\bin\Debug\net9.0\Polymorphism.exe
+D:\Web API Projects\Polymorphism\Polymorphism\bin\Debug\net9.0\Polymorphism.deps.json
+D:\Web API Projects\Polymorphism\Polymorphism\bin\Debug\net9.0\Polymorphism.runtimeconfig.json
+D:\Web API Projects\Polymorphism\Polymorphism\bin\Debug\net9.0\Polymorphism.dll
+D:\Web API Projects\Polymorphism\Polymorphism\bin\Debug\net9.0\Polymorphism.pdb
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.AssemblyInfoInputs.cache
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.AssemblyInfo.cs
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.csproj.CoreCompileInputs.cache
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.dll
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\refint\Polymorphism.dll
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.pdb
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\Polymorphism.genruntimeconfig.cache
+D:\Web API Projects\Polymorphism\Polymorphism\obj\Debug\net9.0\ref\Polymorphism.dll
